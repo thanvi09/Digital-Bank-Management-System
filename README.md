@@ -1,6 +1,7 @@
 Mini_Banking_System
 
-This project is a simulation of a mini banking system created for the CCC assignment. It demonstrates how stack and vector data structures can be applied in a banking environment.
+This project is a simulation of a mini banking system created for the CCC assignment.
+It demonstrates how stack and vector data structures can be applied in a banking environment.
 
 The repository contains two parts:
 
@@ -10,11 +11,13 @@ The repository contains two parts:
 
 The C++ file is included for academic documentation and does not affect website deployment on platforms like Vercel.
 
-📘 Concepts Implemented 1️⃣ Stack — Transaction History (LIFO)
+📘 Concepts Implemented
+1️⃣ Stack — Transaction History (LIFO)
 
-Transactions follow a Last-In First-Out order. Each new transaction is pushed to the top of the stack.
+Transactions follow a Last-In First-Out order.
+Each new transaction is pushed to the top of the stack.
 
-In C++ → stack
+In C++ → stack<T>
 
 In JavaScript → unshift() to simulate LIFO
 
@@ -22,7 +25,7 @@ In JavaScript → unshift() to simulate LIFO
 
 Accounts are stored in a vector-like structure:
 
-In C++ → vector
+In C++ → vector<Account>
 
 In JavaScript → array stored in localStorage
 
@@ -56,7 +59,9 @@ The system implements:
 
 These operations are implemented in both the C++ version and the web simulation.
 
-📂 Project Structure / ├── index.html
+📂 Project Structure
+/
+├── index.html
 
 ├── login.html
 
@@ -66,9 +71,13 @@ These operations are implemented in both the C++ version and the web simulation.
 
 ├── admin.html
 
+│
+
 ├── css/
 
 ├── js/
+
+│
 
 ├── bank.cpp
 
@@ -84,7 +93,8 @@ Stack-based transaction history
 
 Menu-driven banking simulation
 
-This file is part of the assignment’s documentation. It will not affect deployment since static hosting platforms ignore .cpp files.
+This file is part of the assignment’s documentation.
+It will not affect deployment since static hosting platforms ignore .cpp files.
 
 🎯 Purpose
 
